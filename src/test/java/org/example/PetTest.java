@@ -164,3 +164,11 @@ class PetTest {
     void testEquals() {
     }
 
+    @Test
+    void testHashCode() {
+    }
+
+    @Test
+    void testToString1() {
+    }
+}
