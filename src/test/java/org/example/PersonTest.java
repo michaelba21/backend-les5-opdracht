@@ -352,3 +352,11 @@ class PersonTest {
         assertEquals(1, person.getChildren().size());
         assertTrue(person.getChildren().contains(child));
     }
+    @Test
+    void testSetPets() {
+        List<Pet> newPets = List.of(pet);
+        person.setPets(newPets);
+        assertEquals(1, person.getPets().size());
+        assertTrue(person.getPets().contains(pet));
+    }
+}
